@@ -63,7 +63,7 @@ show(vcf)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db27f19e84b 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e10974ef4 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

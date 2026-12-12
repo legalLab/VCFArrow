@@ -97,7 +97,7 @@ vcf_extract_samples(vcf, samples = c("Pv14", "Pv27", "Pv28"))
 #>   Phased:  1971 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_samp_1db24bcdd1c9 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_samp_333e5f96926c 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -161,7 +161,7 @@ vcf_extract_samples(vcf, samples = c("Pb2Jp", "Pb2Scx", "Pb1Rd"),
 #>   Phased:  29610 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_samp_1db219ae5e97 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_samp_333e46b7e8e3 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

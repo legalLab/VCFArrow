@@ -64,10 +64,10 @@ vcf <- read_vcf(f) |> set_vcf_groups(dirname(f))
 vcf2structure(vcf, out_file = tempfile(fileext = ".str"))
 #> ℹ Accumulating Structure: 9313 variants x 18 samples (0 MiB raw storage)
 #> ℹ Writing Structure file...
-#> ✔ Structure file written to /tmp/Rtmpq4egqB/file1db23d36c40b.str
+#> ✔ Structure file written to /tmp/Rtmp9d3a4I/file333e2aa234f6.str
 vcf2structure(vcf, out_file = tempfile(fileext = ".str"),
               method = "F")
 #> ℹ Accumulating Structure: 9313 variants x 18 samples (0 MiB raw storage)
 #> ℹ Writing Structure file...
-#> ✔ Structure file written to /tmp/Rtmpq4egqB/file1db24daaec8f.str
+#> ✔ Structure file written to /tmp/Rtmp9d3a4I/file333e13a7e0d0.str
 ```

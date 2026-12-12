@@ -76,7 +76,7 @@ vcf_filter_invariant(vcf)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db25710a194 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e3a0705cf 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -138,7 +138,7 @@ vcf_filter_invariant(vcf, strict_poly = TRUE)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db25710a194 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e3a0705cf 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

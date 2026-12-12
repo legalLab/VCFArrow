@@ -68,7 +68,7 @@ vcf_filter_hets(vcf, threshold = 0.5)
 #>   Phased:  39474 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db267d8f414 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e2ad1dbd0 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

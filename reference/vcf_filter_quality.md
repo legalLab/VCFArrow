@@ -69,7 +69,7 @@ vcf_filter_quality(vcf, threshold = 30)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db21a04ed4c 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333ebdf6d55 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

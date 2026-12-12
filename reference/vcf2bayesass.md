@@ -58,5 +58,5 @@ vcf <- read_vcf(f) |> set_vcf_groups(dirname(f))
 vcf2bayesass(vcf, out_file = tempfile(fileext = ".immanc"))
 #> ℹ Accumulating BayesAss: 9313 variants x 18 samples (0 MiB raw storage)
 #> ℹ Writing BayesAss file...
-#> ✔ BayesAss file written to /tmp/Rtmpq4egqB/file1db2333ebfd3.immanc
+#> ✔ BayesAss file written to /tmp/Rtmp9d3a4I/file333e4c16e292.immanc
 ```

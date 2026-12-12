@@ -60,7 +60,7 @@ vcf_filter_indels(vcf)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db252b96156 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e18e8efd0 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

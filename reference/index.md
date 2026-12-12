@@ -76,6 +76,8 @@
   : vcf_filter_biallelic
 - [`vcf_filter_coverage()`](https://legallab.github.io/VCFArrow/reference/vcf_filter_coverage.md)
   : vcf_filter_coverage
+- [`vcf_filter_group_missingness()`](https://legallab.github.io/VCFArrow/reference/vcf_filter_group_missingness.md)
+  : vcf_filter_group_missingness
 - [`vcf_filter_hets()`](https://legallab.github.io/VCFArrow/reference/vcf_filter_hets.md)
   : vcf_filter_hets
 - [`vcf_filter_indels()`](https://legallab.github.io/VCFArrow/reference/vcf_filter_indels.md)

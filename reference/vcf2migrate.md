@@ -89,5 +89,5 @@ vcf <- read_vcf(f) |> set_vcf_groups(dirname(f))
 vcf2migrate(vcf, out_file = tempfile(fileext = ".txt"))
 #> ℹ Accumulating Migrate-N (S): 9313 variants x 18 samples (0 MiB raw storage)
 #> ℹ Writing Migrate-N (S) file: 94 loci...
-#> ✔ Migrate-N file written to /tmp/Rtmpq4egqB/file1db22b736061.txt
+#> ✔ Migrate-N file written to /tmp/Rtmp9d3a4I/file333ede9b6d3.txt
 ```

@@ -63,5 +63,5 @@ vcf <- read_vcf(f) |> set_vcf_groups(dirname(f))
 vcf2smartsnp(vcf, out_file = tempfile(fileext = ".txt"))
 #> ℹ Building SmartSNP: 9313 variants x 18 samples (0 MiB raw storage)
 #> ℹ Writing SmartSNP file...
-#> ✔ SmartSNP files written to /tmp/Rtmpq4egqB/file1db27b4876eb.txt and /tmp/Rtmpq4egqB/file1db27b4876eb_samples.smartsnp
+#> ✔ SmartSNP files written to /tmp/Rtmp9d3a4I/file333e622e92d3.txt and /tmp/Rtmp9d3a4I/file333e622e92d3_samples.smartsnp
 ```

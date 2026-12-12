@@ -47,8 +47,8 @@ vcf <- read_vcf(f)
 rm(vcf)
 vcf_gc()
 #> VCFArrow: 2 temp directories are still live (VCFArrow objects not yet GC'd):
-#>   /tmp/Rtmpq4egqB/arrow_vcf_1db214a212da
-#>   /tmp/Rtmpq4egqB/arrow_vcf_1db259651327
+#>   /tmp/Rtmp9d3a4I/arrow_vcf_333e256ca19a
+#>   /tmp/Rtmp9d3a4I/arrow_vcf_333e4e0427b4
 #>   → rm() all VCFArrow objects, then call vcf_gc() again.
 #>   → Or call vcf_gc(force = TRUE) to delete regardless.
 ```

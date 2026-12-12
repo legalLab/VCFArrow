@@ -1,6 +1,19 @@
 # Changelog
 
+## VCFArrow 1.1.0
+
+- New function
+  [`vcf_filter_group_missingness()`](https://legallab.github.io/VCFArrow/reference/vcf_filter_group_missingness.md)
+  removes loci by missingness measured separately in each group (set
+  with
+  [`set_vcf_groups()`](https://legallab.github.io/VCFArrow/reference/set_vcf_groups.md))
+  instead of over all samples. `threshold` is one value for all groups
+  or a vector named by group (groups it does not name get the default,
+  0.1), and `min_groups` sets how many groups must pass (default all).
+
 ## VCFArrow 1.0.0
+
+CRAN release: 2026-11-25
 
 - Stable version, second CRAN release.
 

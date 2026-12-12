@@ -67,7 +67,7 @@ vcf_sub_SNVs(vcf, n_SNVs = 1000, seed = 42)
 #>   Phased:  4554 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db26276e02f 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e4475ee6a 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

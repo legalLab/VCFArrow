@@ -97,7 +97,7 @@ vcf_extract_groups(vcf, groups = c("GS", "BS"))
 #>   Phased:  14450 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_samp_1db23d3d452d 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_samp_333e45e92041 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -161,7 +161,7 @@ vcf_extract_groups(vcf, groups = "OG", keep = FALSE)
 #>   Phased:  29610 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_samp_1db25662175d 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_samp_333e45986180 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

@@ -47,6 +47,7 @@
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_adr.html</loc></url>
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_biallelic.html</loc></url>
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_coverage.html</loc></url>
+<url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_group_missingness.html</loc></url>
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_hets.html</loc></url>
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_indels.html</loc></url>
 <url><loc>https://legallab.github.io/VCFArrow/reference/vcf_filter_invariant.html</loc></url>

@@ -73,7 +73,7 @@ vcf_filter_missingness(vcf, threshold = 0.2)
 #>   Phased:  9756 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db245890a3f 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e328fdbc6 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

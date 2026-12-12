@@ -60,7 +60,7 @@ vcf_filter_biallelic(vcf)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db219478906 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e77ee38f3 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

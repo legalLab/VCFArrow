@@ -89,7 +89,7 @@ vcf_filter_paralogs(vcf, threshold_rk = 0.2, threshold_rpt = 0.5)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db23d282fd 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e59c1f505 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

@@ -157,7 +157,7 @@ vcf_bind(ingroup, outgroup, mode = "intersect")
 #>   Phased:  4284 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_bind_1db2e3af72b 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_bind_333e57a33a9 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -218,7 +218,7 @@ vcf_bind(ingroup, outgroup, mode = "union", absent_as = "missing")
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_bind_1db24c06cef0 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_bind_333e443bdf1a 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -282,7 +282,7 @@ vcf_bind(vcf_filter_missingness(ingroup, 0.2), outgroup, outgroup = TRUE,
 #>   Phased:  11322 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_bind_1db26eb1a6af 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_bind_333e78212c27 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

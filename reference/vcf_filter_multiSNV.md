@@ -103,7 +103,7 @@ vcf_filter_multiSNV(vcf, block_size = 10000, minSNV = 2, maxSNV = 5)
 #>   Phased:  126 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db272a520c0 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e3df5c26d 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -166,7 +166,7 @@ vcf_filter_multiSNV(vcf, minSNV = 2, maxSNV = 5, over_max = "truncate")
 #>   Phased:  126 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db272a520c0 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e3df5c26d 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):

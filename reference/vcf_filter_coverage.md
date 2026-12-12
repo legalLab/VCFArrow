@@ -97,7 +97,7 @@ vcf_filter_coverage(vcf, threshold = 10)
 #>   Phased:  45612 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_coverage_1db217239667 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_coverage_333e12f64c0a 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -160,7 +160,7 @@ vcf_filter_coverage(vcf, threshold = 10, strict = FALSE)
 #>   Phased:  26622 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db261a6ce26 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e176fcdff 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
@@ -222,7 +222,7 @@ vcf_filter_coverage(vcf, threshold = 10, strict = FALSE, strict_poly = TRUE)
 #>   Phased:  25506 
 #> 
 #> Storage:
-#>   Path: /tmp/Rtmpq4egqB/arrow_vcf_1db261a6ce26 
+#>   Path: /tmp/Rtmp9d3a4I/arrow_vcf_333e176fcdff 
 #>   Genotype chunk files: 1 
 #> 
 #> Variants (first 5 rows):
