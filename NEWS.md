@@ -1,3 +1,11 @@
+# VCFArrow 1.1.0
+
+* New function `vcf_filter_group_missingness()` removes loci by missingness
+  measured separately in each group (set with `set_vcf_groups()`) instead of
+  over all samples. `threshold` is one value for all groups or a vector named
+  by group (groups it does not name get the default, 0.1), and `min_groups`
+  sets how many groups must pass (default all).
+
 # VCFArrow 1.0.0
 
 * Stable version, second CRAN release.
